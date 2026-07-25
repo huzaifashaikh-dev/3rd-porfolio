@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huzaifa Shaikh — Software Engineer</title>
+<meta name="description" content="Portfolio of Huzaifa Shaikh, a software engineering student building for the web.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0e0c'/%3E%3Ctext x='50%25' y='58%25' font-size='46' fill='%2339ff14' font-family='monospace' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="crt-overlay" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header__inner">
+    <a href="#top" class="logo">huzaifa<span class="dim">@</span>dev<span class="dim">:~$</span><span class="cursor-inline"></span></a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primaryNav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="primaryNav">
+      <a href="#projects"><span class="dim">cd</span> ~/projects</a>
+      <a href="#stack"><span class="dim">cat</span> stack.json</a>
+      <a href="#contributions"><span class="dim">git</span> log</a>
+      <a href="#blog"><span class="dim">ls</span> ~/blog</a>
+      <a href="#contact" class="nav__cta"><span class="dim">./</span>contact.sh</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="terminal hero__terminal">
+        <div class="terminal__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="terminal__title">guest@huzaifa — -zsh — 80×24</span>
+        </div>
+        <div class="terminal__body" id="typeTarget" aria-live="polite">
+          <!-- filled by script.js -->
+        </div>
+      </div>
+
+      <div class="hero__actions" id="heroActions" hidden>
+        <a href="#projects" class="btn btn--primary">--view-projects</a>
+        <a href="#contact" class="btn btn--ghost">--get-in-touch</a>
+        <a href="https://github.com/huzaifashaikh-dev" target="_blank" rel="noopener" class="btn btn--ghost">--github</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <p class="section__eyebrow">~/projects <span class="dim">$</span> ls -la</p>
+      <h2 class="section__title">things I've shipped</h2>
+
+      <div class="project-grid">
+
+        <article class="project-card reveal">
+          <div class="project-card__head">
+            <span class="project-card__index">project[0]</span>
+            <span class="project-card__status">status: <span class="ok">live</span></span>
+          </div>
+          <div class="project-card__code">
+<pre><code><span class="ln">1</span><span class="kw">const</span> <span class="var">project</span> = {
+<span class="ln">2</span>  <span class="prop">name</span>: <span class="str">"SIGNAL"</span>,
+<span class="ln">3</span>  <span class="prop">type</span>: <span class="str">"agency portfolio site"</span>,
+<span class="ln">4</span>  <span class="prop">stack</span>: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>],
+<span class="ln">5</span>  <span class="prop">focus</span>: <span class="str">"bold type, clean grid"</span>
+<span class="ln">6</span>};</code></pre>
+          </div>
+          <p class="project-card__desc">A portfolio site built for a marketing agency — vanilla HTML/CSS/JS, no framework overhead, just clean structure and a confident layout.</p>
+          <div class="project-card__tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-arrow">view code →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__head">
+            <span class="project-card__index">project[1]</span>
+            <span class="project-card__status">status: <span class="ok">live</span></span>
+          </div>
+          <div class="project-card__code">
+<pre><code><span class="ln">1</span><span class="kw">const</span> <span class="var">project</span> = {
+<span class="ln">2</span>  <span class="prop">name</span>: <span class="str">"LUXE BAZAAR"</span>,
+<span class="ln">3</span>  <span class="prop">type</span>: <span class="str">"e-commerce homepage"</span>,
+<span class="ln">4</span>  <span class="prop">theme</span>: <span class="str">"black & gold, luxury retail"</span>,
+<span class="ln">5</span>  <span class="prop">built_with</span>: <span class="str">"Stitch UI + Claude"</span>
+<span class="ln">6</span>};</code></pre>
+          </div>
+          <p class="project-card__desc">A luxury e-commerce concept for the Pakistani market — designed the palette and layout from scratch instead of reaching for a generic template.</p>
+          <div class="project-card__tags">
+            <span>HTML</span><span>CSS</span><span>UI Design</span>
+          </div>
+          <div class="project-card__links">
+            <a href="#" class="link-arrow">view code →</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__head">
+            <span class="project-card__index">project[2]</span>
+            <span class="project-card__status">status: <span class="ok">live</span></span>
+          </div>
+          <div class="project-card__code">
+<pre><code><span class="ln">1</span><span class="kw">const</span> <span class="var">project</span> = {
+<span class="ln">2</span>  <span class="prop">name</span>: <span class="str">"this-portfolio"</span>,
+<span class="ln">3</span>  <span class="prop">type</span>: <span class="str">"personal site"</span>,
+<span class="ln">4</span>  <span class="prop">stack</span>: [<span class="str">"HTML"</span>, <span class="str">"CSS"</span>, <span class="str">"JS"</span>],
+<span class="ln">5</span>  <span class="prop">easter_egg</span>: <span class="str">"you're looking at it"</span>
+<span class="ln">6</span>};</code></pre>
+          </div>
+          <p class="project-card__desc">The site you're on right now — a terminal-themed portfolio built to practice layout, motion, and pushing clean commits to GitHub.</p>
+          <div class="project-card__tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://github.com/huzaifashaikh-dev" target="_blank" rel="noopener" class="link-arrow">view code →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="section" id="stack">
+    <div class="wrap">
+      <p class="section__eyebrow">~ <span class="dim">$</span> cat stack.json</p>
+      <h2 class="section__title">tools &amp; technologies</h2>
+
+      <div class="stack-grid">
+        <div class="tech-chip reveal"><span class="tech-chip__icon">&lt;/&gt;</span>HTML5</div>
+        <div class="tech-chip reveal"><span class="tech-chip__icon">{ }</span>CSS3</div>
+        <div class="tech-chip reveal"><span class="tech-chip__icon">JS</span>JavaScript</div>
+        <div class="tech-chip reveal"><span class="tech-chip__icon">⎇</span>Git</div>
+        <div class="tech-chip reveal"><span class="tech-chip__icon">⌥</span>GitHub</div>
+        <div class="tech-chip reveal"><span class="tech-chip__icon">▣</span>VS Code</div>
+        <div class="tech-chip tech-chip--learning reveal"><span class="tech-chip__icon">⚡</span>Supabase<span class="tech-chip__tag">learning</span></div>
+        <div class="tech-chip tech-chip--learning reveal"><span class="tech-chip__icon">$</span>Stripe<span class="tech-chip__tag">learning</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GITHUB CONTRIBUTIONS -->
+  <section class="section" id="contributions">
+    <div class="wrap">
+      <p class="section__eyebrow">~ <span class="dim">$</span> git log --graph --all</p>
+      <h2 class="section__title">commit activity</h2>
+
+      <div class="terminal contrib-terminal reveal">
+        <div class="terminal__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="terminal__title">contributions.png</span>
+        </div>
+        <div class="terminal__body contrib-terminal__body">
+          <img
+            class="contrib-graph"
+            src="https://ghchart.rshah.org/39ff14/huzaifashaikh-dev"
+            alt="GitHub contribution graph for huzaifashaikh-dev"
+            loading="lazy"
+            onerror="this.closest('.contrib-terminal__body').classList.add('contrib-graph--error')">
+          <p class="contrib-fallback">Graph didn't load? <a href="https://github.com/huzaifashaikh-dev" target="_blank" rel="noopener">view the activity on GitHub →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="section" id="blog">
+    <div class="wrap">
+      <p class="section__eyebrow">~/blog <span class="dim">$</span> ls -la</p>
+      <h2 class="section__title">writing</h2>
+
+      <ul class="blog-list">
+        <li class="blog-item reveal">
+          <a href="#">
+            <span class="blog-item__file">building-my-first-portfolio.md</span>
+            <span class="blog-item__excerpt">Notes on planning a personal site from a blank VS Code window, one section at a time.</span>
+            <span class="blog-item__date">2026-06</span>
+          </a>
+        </li>
+        <li class="blog-item reveal">
+          <a href="#">
+            <span class="blog-item__file">first-real-push-to-github.md</span>
+            <span class="blog-item__excerpt">What actually happens between git add and a live repo — the workflow I wish I'd known earlier.</span>
+            <span class="blog-item__date">2026-06</span>
+          </a>
+        </li>
+        <li class="blog-item reveal">
+          <a href="#">
+            <span class="blog-item__file">why-im-learning-supabase-and-stripe.md</span>
+            <span class="blog-item__excerpt">Moving past static pages — hooking up a database, auth, and payments without a custom backend.</span>
+            <span class="blog-item__date">2026-07</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--contact" id="contact">
+    <div class="wrap">
+      <p class="section__eyebrow">~ <span class="dim">$</span> ./contact.sh</p>
+      <h2 class="section__title">let's build something</h2>
+
+      <div class="terminal contact-terminal reveal">
+        <div class="terminal__bar">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+          <span class="terminal__title">contact.sh</span>
+        </div>
+        <div class="terminal__body">
+          <p class="contact-line"><span class="dim">$</span> echo $EMAIL</p>
+          <div class="email-row">
+            <span id="emailText">huzaifa@example.dev</span>
+            <button class="copy-btn" id="copyBtn" aria-label="Copy email address">
+              <span class="copy-btn__label">copy</span>
+            </button>
+          </div>
+
+          <p class="contact-line"><span class="dim">$</span> cat socials.txt</p>
+          <div class="social-row">
+            <a href="https://github.com/huzaifashaikh-dev" target="_blank" rel="noopener">--github</a>
+            <a href="#" target="_blank" rel="noopener">--linkedin</a>
+            <a href="#" target="_blank" rel="noopener">--twitter</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer__inner">
+    <p><span class="dim">#</span> built with HTML, CSS &amp; JS — Hyderabad, Pakistan</p>
+    <p class="dim">© <span id="year"></span> Huzaifa Shaikh<span class="cursor-inline"></span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
